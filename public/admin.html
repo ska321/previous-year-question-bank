@@ -1,0 +1,134 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Admin – Upload</title>
+
+<style>
+body{
+  font-family: "Segoe UI", Roboto, Arial;
+  margin:0;
+  background:#eef1f7;
+}
+
+.header{
+  background:#111827;
+  padding:16px 20px;
+  color:white;
+  font-size:24px;
+  font-weight:600;
+  box-shadow:0 2px 8px rgba(0,0,0,0.2);
+}
+
+.container{
+  max-width:600px;
+  margin:40px auto;
+  background:white;
+  padding:30px;
+  border-radius:15px;
+  box-shadow:0 3px 15px rgba(0,0,0,0.12);
+}
+
+h2{
+  margin-bottom:20px;
+}
+
+.input{
+  margin-bottom:15px;
+  display:flex;
+  flex-direction:column;
+}
+
+.input label{
+  font-weight:600;
+  margin-bottom:5px;
+}
+
+.input input{
+  padding:12px;
+  border-radius:8px;
+  border:1px solid #ddd;
+  font-size:15px;
+}
+
+button{
+  width:100%;
+  padding:12px;
+  font-size:16px;
+  background:#4b6bfb;
+  border:none;
+  color:white;
+  border-radius:8px;
+  cursor:pointer;
+  margin-top:10px;
+  font-weight:600;
+  transition:0.2s;
+}
+button:hover{
+  background:#3554e6;
+}
+
+#uploadMsg{
+  margin-top:15px;
+  font-size:16px;
+  color:green;
+  font-weight:600;
+}
+
+.back{
+  text-decoration:none;
+  display:inline-block;
+  margin-top:15px;
+  color:#4b5563;
+}
+.back:hover{
+  text-decoration:underline;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="header">Admin Panel</div>
+
+<div class="container">
+
+<h2>Upload New Paper</h2>
+
+<form id="uploadForm">
+
+  <div class="input">
+    <label>Title</label>
+    <input name="title" required />
+  </div>
+
+  <div class="input">
+    <label>Branch</label>
+    <input name="branch" required />
+  </div>
+
+  <div class="input">
+    <label>Year</label>
+    <input name="year" type="number" />
+  </div>
+
+  <div class="input">
+    <label>File (PDF/Image)</label>
+    <input type="file" name="file" accept="application/pdf,image/*" required />
+  </div>
+
+  <button type="submit">Upload</button>
+
+</form>
+
+<div id="uploadMsg"></div>
+
+<a href="index.html" class="back">← Back to Homepage</a>
+
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>
